@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=CannonBall
+Icon=cannonball
+Exec=/usr/bin/cannonball
+[X-Sailjail]
+OrganizationName=org.cannonball
+ApplicationName=cannonball
+Permissions=Audio
